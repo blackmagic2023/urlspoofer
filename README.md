@@ -14,3 +14,13 @@ Run urlspoofer
 ```
 python3 urlspoofer.py
 ```
+
+Input: 
+```
+http(s)://<example>.com/online
+```
+
+Output: 
+```
+https://is.gd/jAxBiv
+```
